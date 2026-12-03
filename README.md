@@ -7,14 +7,14 @@
 Windows（PowerShell）：
 
 ```powershell
-git clone https://github.com/你的用户名/claude-skills.git
+git clone https://github.com/15610922958/claude-skills.git
 Copy-Item claude-skills\body-composition-report -Destination $env:USERPROFILE\.claude\skills\ -Recurse -Force
 ```
 
 macOS / Linux：
 
 ```bash
-git clone https://github.com/你的用户名/claude-skills.git
+git clone https://github.com/15610922958/claude-skills.git
 cp -r claude-skills/body-composition-report ~/.claude/skills/
 ```
 
